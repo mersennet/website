@@ -148,8 +148,8 @@ export function Operate() {
             </div>
             <p className={styles.ecoDesc}>
               One command on any Ubuntu 22.04+ / Debian 12+ server. The installer verifies the
-              signed release, restores a state snapshot and starts a hardened systemd service —
-              your node is in sync in about a minute.
+              signed release, restores a state snapshot and starts a hardened systemd service:
+              your node is in sync in minutes.
             </p>
             <CopyCommand command={LINKS.installOneLiner} />
             <div className={styles.opLinks}>
