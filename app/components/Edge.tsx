@@ -28,7 +28,7 @@ const MOAT_ROWS: { cap: string; marks: (boolean | null)[] }[] = [
 
 function Mark({ v }: { v: boolean | null }) {
   if (v === true) return <span className={styles.moatYes}>✓</span>;
-  if (v === false) return <span className={styles.moatNo}>—</span>;
+  if (v === false) return <span className={styles.moatNo}>-</span>;
   return <span className={styles.moatPart}>◐</span>;
 }
 

@@ -28,7 +28,7 @@ const TYPESCRIPT: CodeLine[] = [
   [{ t: 'const', c: 'k' }, { t: ' vk = ViewingKeyHelpers.' }, { t: 'fromSeed', c: 'f' }, { t: '(' }, { t: "'my recovery phrase'", c: 's' }, { t: ');' }],
   [{ t: 'const', c: 'k' }, { t: ' wallet = ' }, { t: 'new', c: 'k' }, { t: ' ' }, { t: 'ShieldedClient', c: 'f' }, { t: '({ provider, viewingKey: vk });' }],
   [],
-  [{ t: '// Margin is proven in zero knowledge — the order carries no identity.', c: 'c' }],
+  [{ t: '// Margin is proven in zero knowledge: the order carries no identity.', c: 'c' }],
   [{ t: 'await', c: 'k' }, { t: ' wallet.' }, { t: 'placeOrder', c: 'f' }, { t: '({ marketId: ' }, { t: '1n', c: 'n' }, { t: ', side: ' }, { t: "'buy'", c: 's' }, { t: ', price: ' }, { t: '1043n', c: 'n' }, { t: ', size: ' }, { t: '40n', c: 'n' }, { t: ' });' }],
   [],
   [{ t: '// Balances are reconstructed locally from notes only you can decrypt.', c: 'c' }],
@@ -36,7 +36,7 @@ const TYPESCRIPT: CodeLine[] = [
 ];
 
 const CURL: CodeLine[] = [
-  [{ t: '# Standard JSON-RPC — eth_* plus the mersennet_* shielded namespace.', c: 'c' }],
+  [{ t: '# Standard JSON-RPC: eth_* plus the mersennet_* shielded namespace.', c: 'c' }],
   [{ t: 'curl', c: 'f' }, { t: ' -s https://rpc.mersennet.com -X POST \\' }],
   [{ t: "  -H 'content-type: application/json' \\" }],
   [{ t: "  -d '", c: 's' }, { t: '{"jsonrpc":"2.0","id":1,', c: 's' }],

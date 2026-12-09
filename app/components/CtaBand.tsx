@@ -9,7 +9,7 @@ export function CtaBand() {
       <Reveal as="div" className={`${styles.hud} ${styles.cta}`}>
         <h2 className={styles.ctaTitle}>Build on it. Trade on it. Run it.</h2>
         <p className={styles.ctaText}>
-          Deploy a contract, claim testnet {SITE.symbol}, trade on the native order book — or
+          Deploy a contract, claim testnet {SITE.symbol}, trade on the native order book, or
           run a node in one command and register it as a validator. Every part of the network
           is open to test.
         </p>
