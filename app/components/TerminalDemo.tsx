@@ -97,7 +97,7 @@ export function TerminalDemo() {
         <span className={styles.termDots} aria-hidden="true">
           <i /><i /><i />
         </span>
-        <span>mersennet — shielded session</span>
+        <span>mersennet: shielded session</span>
         <span className={styles.termLive}>PREVIEW · privacy hard fork</span>
       </div>
       <div className={styles.termBody} ref={bodyRef} aria-live="off">

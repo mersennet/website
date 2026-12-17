@@ -24,7 +24,7 @@ const ECOSYSTEM = [
   {
     name: 'Staking & Validators',
     status: 'Live',
-    desc: 'Delegate MRSN or register your node as a validator — the set is open.',
+    desc: 'Delegate MRSN or register your node as a validator. The set is open.',
     href: LINKS.staking,
   },
   {
